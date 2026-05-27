@@ -1,0 +1,35 @@
+Final Quiz Responses
+Learner Name: Coursera Learner
+
+Question 1: For what purpose do business intelligence analysts use Tableau?
+Answer: To consolidate data sources, analyze data, and create reports and dashboards.
+
+Question 2: In the context of importing a dataset into Tableau Public, which one of the following statements is correct?
+Answer: Tableau will automatically identify the correct data types, and in the data pane at the bottom of the window, you will get a preview of your dataset.
+
+Question 3: What is the Web Authoring tool in Tableau Public used for?
+Answer: To start creating a workbook
+
+Question 4: The symbols next to a field name represent_____________.
+Answer: The data type of the field
+
+Question 5: Which of the following is essential to make visualizations easier to read and comprehend?
+Answer: Color
+
+Question 6: True or False? With a filter applied on a measure, you can include or exclude the Null values.
+Answer: True
+
+Question 7: Which of the following would be considered as best practices to design the dashboard? (Choose three options)
+Answer:
+- Keep your most important information in the top left corner
+- Avoid pulling all of the details into the dashboard
+- Utilize full-screen mode
+
+Question 8: Select the most correct statement regarding filters and parameters in dashboards.
+Answer: A filter applied on a single view can be used to filter all the worksheets used to build the dashboard.
+
+Question 9: Which of the following statements is most accurate in the context of Tableau stories?
+Answer: A Tableau story consists of fundamental blocks called story points.
+
+Question 10: Which of the following best describes the use of ‘add text’ in a Tableau story?
+Answer: To include a description

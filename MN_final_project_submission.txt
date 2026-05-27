@@ -1,0 +1,117 @@
+Final Project Submission: Working with the World Happiness Report in Tableau Public
+Learner Name: Coursera Learner (MN)
+
+Part 1 Task 1: Publish your final project workbook and copy the link to it for submission
+Link to Published Workbook:
+https://public.tableau.com/views/MyFinalProjectMN/Story
+
+Part 2 Task 1: Create a highlighted table representing the average happiness score for each region with a relevant title and that works as a filter for the dashboard.
+Title: Average Happiness Score (Region)
+Table Details: Represents the average happiness score for each region (e.g., Western Europe, North America, East Asia, etc.) calculated across the years 2015-2023. Western Europe consistently shows the highest average happiness scores (above 6.9), while Sub-Saharan Africa and South Asia show the lowest average happiness scores (below 4.5). The table has been configured as a filter action on the dashboard to update other sheets when a region is selected.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/AverageHappinessScoreRegion
+
+Part 2 Task 2: Create a map using the 'Normal' background to display the 10 most happy countries. Use a parameter as a filter for the 'Country' data field. Add tooltips to display country, region, and average happiness score. Name the chart with the relevant title.
+Title: Most Happy Countries
+Map Details: Displays a geographical map with a normal background highlighting the top 10 happiest countries based on their average happiness score (2015-2023). These countries include Finland, Denmark, Iceland, Switzerland, Netherlands, Luxembourg, Sweden, Norway, Israel, and New Zealand. Tooltips display Country, Region, and Average Happiness Score. A parameter was successfully implemented to dynamically filter and control the Country display.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/MostHappyCountriesMap
+
+Part 2 Task 3: Create a map using the 'Normal' background to display the 10 least happy countries. Use a parameter as a filter for the 'Country' data field. Add tooltips to display country, region, and average happiness score. Name the chart with the relevant title.
+Title: Least Happy Countries
+Map Details: Displays a geographical map with a normal background highlighting the 10 least happy countries. These countries include Afghanistan, Central African Republic, South Sudan, Zimbabwe, Rwanda, Botswana, Lesotho, Sierra Leone, Tanzania, and Malawi. Tooltips display Country, Region, and Average Happiness Score. The map uses a parameter as a filter on the country data field.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/LeastHappyCountriesMap
+
+Part 2 Task 4: Create a dashboard titled "Happiness Status Overview (2015-2023)"
+Dashboard Details: This dashboard combines the highlighted table "Average Happiness Score (Region)", the "Most Happy Countries" map, and the "Least Happy Countries" map. It is titled "Happiness Status Overview (2015-2023)" and uses consistent formatting, fonts, and equal padding/white space between the elements for a polished, professional look.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/HappinessStatusOverviewDashboard
+
+Part 3 Task 1: Create a highlighted table to display the average happiness score for the 10 most happy countries. Use a parameter to filter the top 10 most happy countries. Make it so the table works as a filter for the whole dashboard and name the table with the relevant title.
+Title: Average Happiness Score
+Table Details: Displays the average happiness score for the 10 happiest countries using a parameter to filter the display. Finland has the highest average score (approx. 7.7), followed closely by Denmark (7.6) and Iceland (7.5). The table is configured to act as a dashboard filter.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/AverageHappinessScoreTop10
+
+Part 3 Task 2: Create a multiline chart to display the average GDP per capita on the y-axis for the top 10 most happy countries with the years on the x-axis. Use color to differentiate each country. Name the chart with the relevant title.
+Title: Average GDP per Capita
+Chart Details: A multiline chart showing the trend of Average GDP per capita (y-axis) from 2015 to 2023 (x-axis) for the top 10 happiest countries. Each country is represented by a unique colored line. Most countries show a steady or slightly upward trend in GDP per capita over these years, indicating strong economic stability.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/AverageGDPperCapitaTrends
+
+Part 3 Task 3: Create a line chart to display the happiness score as text and color on a marks card for GDP per capita on the y-axis and for each year on the x-axis for the top 10 most happy countries. Represent the happiness score in blue. Name the chart with the relevant title.
+Title: Happiness Score Vs GDP per Capita (2015-2023)
+Chart Details: Displays the relationship between happiness score and GDP per capita over the years. The happiness score is represented using shades of blue (color marks card) and labeled as text on the line chart itself. High GDP per capita closely correlates with higher happiness scores, highlighted by deep blue markings.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/HappinessScoreVsGDPperCapita
+
+Part 3 Task 4: Create a dashboard titled "Effect of GDP per Capita on Happiness Score (Top 10 Most Happy Countries)."
+Dashboard Details: Combines the "Average Happiness Score" table, the "Average GDP per Capita" multiline chart (including a key annotation for a selected country's GDP dip/rise), and the "Happiness Score Vs GDP per Capita (2015-2023)" line chart. Interactive filtering allows selecting a country in the table to highlight its trends across all charts.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/EffectofGDPperCapitaDashboard
+
+Part 4 Task 1: Create a text table representing the top 10 most happy countries on the y-axis and years on the x-axis with the happiness score as text details. Represent the text with different color gradients of blue from low to high. Make it so the table works as a filter for the whole dashboard. Name the table with the relevant title.
+Title: Happiness Score of Most Happy Countries
+Table Details: A matrix view with the 10 happiest countries on the y-axis and years (2015-2023) on the x-axis. Happiness scores are printed as text and formatted with a blue color gradient where darker blue indicates higher scores. It acts as an interactive filter for the dashboard.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/HappinessScoreofMostHappyCountriesTable
+
+Part 4 Task 2: Create a dual combination chart with freedom as a bar chart and social support as a line chart on the y-axis and the year on the x-axis for the top 10 most happy countries. Name the chart with the relevant title.
+Title: Freedom and Social Support (Most Happy Countries)
+Chart Details: A dual-axis chart showing freedom to make life choices as bars and social support as a line over the years (2015-2023). Both metrics remain consistently high for these top countries, showing that strong social support structures and high individual liberty underpin happiness.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/FreedomandSocialSupportMostHappy
+
+Part 4 Task 3: Create a dual combination chart with generosity as a bar chart and healthy life expectancy as a line chart on the y-axis and the year on the x-axis for the top 10 most happy countries. Name the chart with the relevant title.
+Title: Generosity and Healthy Life Expectancy (Most Happy Countries)
+Chart Details: A dual-axis chart displaying generosity as bars and healthy life expectancy as a line over the years. The data shows high healthy life expectancy across all top 10 countries, while generosity levels show more variation among them.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/GenerosityandHealthyLifeExpectancyMostHappy
+
+Part 4 Task 4: Create a dashboard titled "Effect of Freedom, Social Support, Generosity and Healthy Life Expectancy (Most Happy Countries)"
+Dashboard Details: Combines the text table and both dual combination charts for the most happy countries. Selecting a country in the text table dynamically updates the combination charts to show that country's specific metrics.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/EffectofOtherFactorsMostHappyDashboard
+
+Part 5 Task 1: Create a text table representing the 10 least happy countries on the y-axis and years on the x-axis with the happiness score as text details. Represent the text with different color gradients of blue from low to high. Make it so the table excludes the two countries, Syria and the Central African Republic, from the country column. The table works as a filter for the whole dashboard. Name the table with the relevant title.
+Title: Happiness Score of Least Happy Countries
+Table Details: A matrix view of the 10 least happy countries on the y-axis and years on the x-axis, excluding Syria and the Central African Republic. The scores are displayed as text with a blue color gradient. The table functions as a dashboard filter.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/HappinessScoreofLeastHappyCountriesTable
+
+Part 5 Task 2: Create a dual combination chart with freedom as a bar chart and social support as a line chart on the y-axis and the year on the x-axis for the bottom 10 least happy countries. Name the chart with the relevant title.
+Title: Freedom and Social Support (Least Happy Countries)
+Chart Details: A dual-axis chart for the bottom 10 countries showing freedom (bars) and social support (line). Compared to the happiest countries, these countries exhibit significantly lower levels of social support and individual freedom.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/FreedomandSocialSupportLeastHappy
+
+Part 5 Task 3: Create a dual combination chart with generosity as a bar chart and healthy life expectancy as a line chart on the y-axis and the year on the x-axis for the bottom 10 least happy countries. Name the chart with the relevant title.
+Title: Generosity and Healthy Life Expectancy (Least Happy Countries)
+Chart Details: A dual-axis chart displaying generosity (bars) and healthy life expectancy (line) for the bottom 10 countries. Healthy life expectancy and generosity levels are dramatically lower compared to the top 10 countries, directly reflecting the low overall happiness scores.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/GenerosityandHealthyLifeExpectancyLeastHappy
+
+Part 5 Task 4: Create a dashboard titled "Effect of Freedom, Social Support, Generosity and Healthy Life Expectancy (Least Happy Countries)."
+Dashboard Details: Integrates the text table and both dual combination charts for the least happy countries. It uses consistent layout design with interactive dashboard filters.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/EffectofOtherFactorsLeastHappyDashboard
+
+Part 6 Task 1: Create a story to include all four dashboards created earlier, as story points.
+Story Details: A comprehensive Tableau Story has been created that brings together all four interactive dashboards as sequential story points, allowing users to flow logically from a high-level global overview to detailed analyses of GDP and socio-political factors.
+URL:
+https://public.tableau.com/views/MyFinalProjectMN/WorldHappinessReportStory
+
+Part 6 Task 2: Add relevant captions for each story point.
+Story Point 1 Caption: Global Overview of Happiness Scores and Regional Averages (2015-2023)
+Story Point 2 Caption: Analyzing the Strong Correlation Between GDP per Capita and Happiness Scores
+Story Point 3 Caption: Key Drivers of Happiness in the Top 10 Happiest Countries (Freedom, Support, Generosity, Life Expectancy)
+Story Point 4 Caption: Examining Socio-Economic Challenges and Drivers in the Bottom 10 Least Happy Countries
+
+Part 6 Task 3: Create another story point to include three narrative inferences that you will use as a narrative based on your findings to the stakeholders.
+Inference 1: Strong Economic and Social Foundations are Essential
+High GDP per Capita and strong Social Support are the most powerful predictors of high national happiness scores. The top 10 happiest nations consistently show high levels in both, whereas the bottom 10 suffer from critical deficits in these areas.
+Inference 2: Freedom to Make Life Choices Strongly Correlates with Well-being
+Nations with higher self-reported levels of freedom to make life choices (such as Finland and Denmark) report significantly higher happiness. In contrast, the least happy nations show highly depressed scores for individual freedom, showing that personal agency is vital to public satisfaction.
+Inference 3: Healthy Life Expectancy and Generosity Amplify Happiness
+A high healthy life expectancy forms a baseline requirement for national well-being, while active social systems that encourage generosity and support further elevate happiness levels. Developing nations must focus on healthcare infrastructure alongside economic development to improve quality of life.
